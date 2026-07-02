@@ -1,0 +1,9 @@
+customtkinter
+PyInstaller
+psutil
+resend
+pystray
+Pillow
+olefile
+pypdf
+pyodbc
